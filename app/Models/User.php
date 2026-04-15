@@ -45,4 +45,25 @@ class User extends Authenticatable
             'password' => 'hashed',
         ];
     }
+
+    public function about() 
+{ 
+    return $this->hasOne(About::class); 
+} 
+public function skills() 
+{ 
+    return $this->hasMany(Skill::class); 
+} 
+public function experiences() 
+{ 
+    return $this->hasMany(Experience::class); 
+} 
+public function projects() 
+{ 
+    return $this->hasMany(Project::class); 
+} 
+public function contacts() 
+{ 
+    return $this->hasMany(Contact::class); 
+}
 }
